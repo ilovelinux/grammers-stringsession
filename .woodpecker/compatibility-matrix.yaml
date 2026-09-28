@@ -120,3 +120,7 @@ steps:
       - evaluate: 'CI_PIPELINE_NUMBER == "0"'
     commands:
       - git restore Cargo.toml
+
+depends_on:
+  - name: test
+    optional: true

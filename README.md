@@ -1,5 +1,11 @@
 # grammers-stringsession
 
+![Crates.io Version](https://img.shields.io/crates/v/grammers-stringsession)
+![Crates.io MSRV](https://img.shields.io/crates/msrv/grammers-stringsession?style=flat)
+![Crates.io License](https://img.shields.io/crates/l/grammers-stringsession)
+![Crates.io Size](https://img.shields.io/crates/size/grammers-stringsession)
+[![status-badge](https://ci.codeberg.org/api/badges/18015/status.svg?events=push%2Ccron%2Cmanual&workflow=compatibility-matrix)](https://ci.codeberg.org/repos/18015)
+
 Export and restore a [gramme.rs session] as a portable, versioned base64 string.
 
 Inspired by [Telethon's `StringSession`].

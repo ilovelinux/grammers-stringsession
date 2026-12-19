@@ -1,14 +1,15 @@
 when:
   - event: pull_request
+    path: &paths
+      exclude:
+        - 'LICENSE*'
+        - 'benches/**'
   - event: push
     branch: main
+    path: *paths
   - event: cron
     cron: cron_daily
   - event: manual
-  - path:
-      exclude:
-      - 'LICENSE*'
-      - 'benches/**'
 
 variables:
   RUST_ENV: &RUST_ENV

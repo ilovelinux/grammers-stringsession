@@ -17,6 +17,7 @@ variables:
     CARGO_TERM_VERBOSE: true
     CARGO_TERM_COLOR: always
     RUST_BACKTRACE: 1
+    CARGO_EDIT_VERSION: 0.13.13
 
 matrix:
   RUST_IMAGE:
@@ -72,7 +73,7 @@ steps:
       - matrix:
           FEATURE: grammers-session-latest
     commands:
-      - cargo install cargo-edit
+      - cargo install cargo-edit --version $CARGO_EDIT_VERSION
       - cargo upgrade --incompatible --package grammers-session
 
   - name: Upgrade dependencies
@@ -91,7 +92,7 @@ steps:
       - matrix:
           UPGRADE_RECURSIVELY: true
     commands:
-      - cargo install --no-default-features --features upgrade cargo-edit
+      - cargo install --no-default-features --features upgrade cargo-edit --version $CARGO_EDIT_VERSION
       - cargo upgrade --incompatible --recursive --exclude grammers-session,grammers-session-0.9.0
 
   - name: Fetch dependencies

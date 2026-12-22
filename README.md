@@ -22,7 +22,7 @@ cargo add grammers-stringsession
 |`feature`|gramme.rs version|
 |:---|:---|
 |`grammers-session-0.9.0`|`~0.9.0`|
-|`grammers-session` (default)|`>=0.10.0, <=0.11.0`|
+|`grammers-session` (default)|`>=0.10.0, <=0.12.0`|
 
 ## Example
 

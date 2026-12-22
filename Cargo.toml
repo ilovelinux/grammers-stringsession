@@ -16,7 +16,7 @@ publish = true
 [dependencies]
 base64 = "0.21"
 grammers-session-0_9_0 = { package = "grammers-session", version = "0.9.0", features = ["serde"], default-features = false, optional = true }
-grammers-session = { version = "0.11.0", features = ["serde"], default-features = false, optional = true }
+grammers-session = { version = "0.12.0", features = ["serde"], default-features = false, optional = true }
 postcard = { version = "1.0.8", features = ["use-std"], default-features = false }
 
 [dev-dependencies]

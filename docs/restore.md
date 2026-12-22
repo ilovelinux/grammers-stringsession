@@ -5,10 +5,7 @@ The session is decoded from `value` and imported into `session`.
 # Examples
 
 ```rust
-# #[cfg(feature = "grammers-session-0.9.0")]
-# extern crate grammers_session_0_9_0 as grammers_session;
-# #[cfg(feature = "grammers-session-git")]
-# extern crate grammers_session_git as grammers_session;
+# use grammers_stringsession::grammers_session as grammers_session;
 use grammers_session::storages::MemorySession;
 # mod env {
 #     pub fn var(_: &str) -> Result<String, ()> {
@@ -30,10 +27,7 @@ Returns `Err` if `value` is not valid base64 (see [`DecodeError`]),
 or the payload fails to deserialize.
 
 ```rust
-# #[cfg(feature = "grammers-session-0.9.0")]
-# extern crate grammers_session_0_9_0 as grammers_session;
-# #[cfg(feature = "grammers-session-git")]
-# extern crate grammers_session_git as grammers_session;
+# use grammers_stringsession::grammers_session as grammers_session;
 use grammers_session::storages::MemorySession;
 
 let session = MemorySession::default();
